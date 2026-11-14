@@ -15,9 +15,9 @@ export default function App() {
   const { theme, toggle } = useTheme();
 
   return (
-    <div className="min-h-screen bg-page text-ink">
+    <div className="min-h-screen overflow-x-clip bg-page text-ink">
       <Sidebar theme={theme} onToggleTheme={toggle} />
-      <main className="pt-14 lg:ml-64 lg:pt-0">
+      <main className="overflow-x-clip pt-14 lg:ml-64 lg:pt-0">
         <Hero />
         <About />
         <Services />
