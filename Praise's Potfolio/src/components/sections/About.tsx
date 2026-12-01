@@ -16,7 +16,8 @@ export default function About() {
       <Reveal from="zoom" duration={1800} className="mt-8">
         <div className="rounded-2xl bg-brand p-8 text-white">
           <p className="text-xl font-semibold leading-snug">
-            {profile.closing}
+            {profile.clos
+            ing}
           </p>
           <a
             href="#contact"
